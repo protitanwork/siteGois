@@ -1,0 +1,50 @@
+.admin-container {
+  max-width: 500px;
+  margin: 60px auto;
+  background: #2d1b10;
+  padding: 40px;
+  border-radius: 12px;
+  color: #fff;
+  font-family: Georgia, serif;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+.admin-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.admin-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.admin-container input,
+.admin-container select {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #412819;
+  color: #fff;
+}
+
+.admin-container button {
+  padding: 12px;
+  background: #a87932;
+  border: none;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.admin-container button:hover {
+  background: #c18b40;
+}
+
+.admin-container p {
+  text-align: center;
+  margin-top: 15px;
+  color: #9ef99e;
+}
